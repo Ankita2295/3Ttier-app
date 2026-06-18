@@ -1,0 +1,13 @@
+replicaCount: 1
+
+image:
+  repository: acrdevayu2026512.azurecr.io/angular-crud
+  tag: "<tag>"
+  pullPolicy: Always
+
+service:
+  type: LoadBalancer
+  port: 80
+
+ingress:
+  enabled: false
